@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>div.rep</title>
+<style type="text/css">
+#one {
+    color: #800000;
+    font-size: 60px;
+}
+#two {
+    width: 50%;           /* 2つのコンテナがそれぞれ50%の幅を持つ */
+    box-sizing: border-box; /* paddingやborderを含めて幅50%を計算 */
+}
+#three {
+	width: 50%;           /* 2つのコンテナがそれぞれ50%の幅を持つ */
+	box-sizing: border-box; /* paddingやborderを含めて幅50%を計算 */
+}
+#four {
+	width: 50%;           /* 2つのコンテナがそれぞれ50%の幅を持つ */
+	box-sizing: border-box; /* paddingやborderを含めて幅50%を計算 */
+}
+#five {
+	width: 50%;           /* 2つのコンテナがそれぞれ50%の幅を持つ */
+	box-sizing: border-box; /* paddingやborderを含めて幅50%を計算 */
+}
+#middlebox{
+	display: flex;  /* 中の .image-box を横並びにする */
+	width: 100%;	
+}
+#middlebox2{
+	display: flex;  /* 中の .image-box を横並びにする */
+	width: 100%;	
+}
+body {
+    background-color: #FFC0CB;
+}
+</style>
+</head>
+
+<body>
+<div id="one">スイーツ一覧<img src="shop.jpg" width="100%" alt=""/></div>
+<div id="middlebox">
+<div id="two"><img src="cake01.jpg" width="100%"  alt=""/></div>
+<div id="three"><img src="cake02.jpg" width="100%" alt=""/></div>
+</div>
+<div id="middlebox2">
+<div id="four"><img src="cake03.jpg" width="100%" alt=""/></div>
+<div id="five"><img src="cake04.jpg" width="100%" alt=""/></div>
+</div>
+</body>
+</html>
